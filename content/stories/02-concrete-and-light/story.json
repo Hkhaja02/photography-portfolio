@@ -1,0 +1,41 @@
+{
+  "slug": "concrete-and-light",
+  "order": 2,
+  "title": "Concrete & Light",
+  "subtitle": "Geometry, rhythm, and shadow across brutalist and sacred architecture.",
+  "category": "Architecture",
+  "location": "Toronto & Abroad",
+  "year": "2025",
+  "featured": true,
+  "filmStockOrCamera": "Nikon D3000 · Canon EOS R · 35mm Film",
+  "coverImage": "01-waffle-atrium.jpg",
+  "directorNote": "Architecture behaves like a film set waiting for light to enter. From brutalist concrete coffers and cantilevered corners to quiet thresholds and minarets, this sequence studies weight, repetition, and silence.",
+  "frames": [
+    {
+      "file": "01-waffle-atrium.jpg",
+      "caption": "Concrete waffle geometry ascending around a quiet interior atrium.",
+      "layout": "full"
+    },
+    {
+      "file": "02-cantilever-shadow.jpg",
+      "caption": "Hard angles and layered concrete catching raking afternoon light.",
+      "layout": "wide"
+    },
+    {
+      "file": "03-vertical-monoliths.jpg",
+      "caption": "Steel and glass towers rising on 35mm film.",
+      "exif": "35mm Film Scan",
+      "layout": "wide"
+    },
+    {
+      "file": "04-cobalt-threshold.jpg",
+      "caption": "A single cobalt door centered inside white clapboard and dense foliage.",
+      "layout": "wide"
+    },
+    {
+      "file": "05-dome-and-minaret.jpg",
+      "caption": "Emerald dome and carved stone minaret against an unobstructed sky.",
+      "layout": "wide"
+    }
+  ]
+}

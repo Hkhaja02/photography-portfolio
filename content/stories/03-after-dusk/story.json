@@ -1,0 +1,36 @@
+{
+  "slug": "after-dusk",
+  "order": 3,
+  "title": "After Dusk",
+  "subtitle": "Long exposures beneath the pines and wide horizons at the edge of night.",
+  "category": "Landscape",
+  "location": "Dark Skies & Open Water",
+  "year": "2025",
+  "featured": true,
+  "filmStockOrCamera": "Canon EOS R · 35mm Film",
+  "coverImage": "01-milky-way-pines.jpg",
+  "directorNote": "When daylight fades, landscape photography becomes an exercise in patience. Thirteen-second exposures pull the Milky Way out of the dark above silhouetted evergreens, balanced against the pale calm of an empty horizon.",
+  "frames": [
+    {
+      "file": "01-milky-way-pines.jpg",
+      "caption": "Thirteen seconds of starlight rising above the pine ridge.",
+      "layout": "full"
+    },
+    {
+      "file": "02-midnight-treeline.jpg",
+      "caption": "Quiet constellations drifting past dark canopy silhouettes.",
+      "layout": "wide"
+    },
+    {
+      "file": "03-twilight-cabin.jpg",
+      "caption": "Timber shelter resting under the last deep blue of twilight.",
+      "layout": "wide"
+    },
+    {
+      "file": "04-quiet-horizon.jpg",
+      "caption": "Negative space and a solitary vessel on 35mm film.",
+      "exif": "35mm Film Scan",
+      "layout": "full"
+    }
+  ]
+}

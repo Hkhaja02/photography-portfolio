@@ -1,0 +1,43 @@
+{
+  "slug": "passing-through",
+  "order": 4,
+  "title": "Passing Through",
+  "subtitle": "Unstaged human moments, tungsten corridors, and warm 35mm street frames.",
+  "category": "Portraits",
+  "location": "In Transit",
+  "year": "2026",
+  "featured": true,
+  "filmStockOrCamera": "Canon EOS R · 35mm Film · Nikon D3000",
+  "coverImage": "01-tungsten-passage.jpg",
+  "directorNote": "Approaching portraiture the way a cinematographer watches a scene unfold — unposed figures moving through tungsten-lit passages, sunlit shorelines, and late-afternoon streets.",
+  "frames": [
+    {
+      "file": "01-tungsten-passage.jpg",
+      "caption": "Solitary figure pausing beneath warm tungsten tiles in an underground passage.",
+      "layout": "pair"
+    },
+    {
+      "file": "02-toward-the-water.jpg",
+      "caption": "Walking out toward the sunlit shoreline on 35mm film.",
+      "exif": "35mm Film Scan",
+      "layout": "wide"
+    },
+    {
+      "file": "03-golden-hour-walk.jpg",
+      "caption": "Late afternoon light catching vibrant color along a quiet street.",
+      "exif": "35mm Film Scan",
+      "layout": "wide"
+    },
+    {
+      "file": "04-afternoon-driveway.jpg",
+      "caption": "Classic chrome and warm shadow tucked beside a quiet garage.",
+      "exif": "35mm Film Scan",
+      "layout": "wide"
+    },
+    {
+      "file": "05-market-steps.jpg",
+      "caption": "Color and texture arranged along shadowed storefront steps.",
+      "layout": "wide"
+    }
+  ]
+}

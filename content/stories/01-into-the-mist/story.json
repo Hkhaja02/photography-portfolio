@@ -1,0 +1,35 @@
+{
+  "slug": "into-the-mist",
+  "order": 1,
+  "title": "Into the Mist",
+  "subtitle": "Stillness where water, rock, and fog dissolve into a single frame.",
+  "category": "Nature",
+  "location": "Northern Waters",
+  "year": "2026",
+  "featured": true,
+  "filmStockOrCamera": "Fujifilm X-HF1 · Canon EOS R",
+  "coverImage": "01-canopy-veil.jpg",
+  "directorNote": "Shot in early morning fog when the horizon disappears completely. Each frame lingers on the boundary between shelter and open water — quiet silhouettes held inside muted silver light.",
+  "frames": [
+    {
+      "file": "01-canopy-veil.jpg",
+      "caption": "Through the canopy — a lone silhouette facing the morning haze.",
+      "layout": "full"
+    },
+    {
+      "file": "02-solitary-shore.jpg",
+      "caption": "Standing at the edge where stone meets an erased horizon.",
+      "layout": "pair"
+    },
+    {
+      "file": "03-fog-horizon.jpg",
+      "caption": "Dark shoreline dissolving into low coastal mist.",
+      "layout": "wide"
+    },
+    {
+      "file": "04-dusk-crossing.jpg",
+      "caption": "Last light across the lake, framed through overhanging branches.",
+      "layout": "wide"
+    }
+  ]
+}
